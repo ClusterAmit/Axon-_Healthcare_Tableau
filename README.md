@@ -46,9 +46,6 @@ doctors, genders, and departments.
 
 -   Tableau
 
-## Dashboard Preview
-
-![Axon Healthcare Dashboard](Dashboard%20Screenshot.webp)
 
 ## How to Use
 
